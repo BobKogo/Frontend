@@ -1,0 +1,17 @@
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Полностью отключаем скролл страницы */
+body {
+  overflow: hidden;
+  background-color: #e5e5e5; /* общий фон под дашбордом, если нужно */
+}
+
+canvas {
+  display: block;
+}
